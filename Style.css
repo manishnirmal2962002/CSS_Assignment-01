@@ -1,0 +1,44 @@
+h1{
+    color:red;
+}
+
+h2{
+    color:rgb(6, 236, 6);
+    font-style: italic;
+}
+
+span{
+    background-color: yellow;
+    font-weight: bold;
+}
+
+.yesji{
+  font-style: italic;
+  text-decoration: underline;
+}
+
+.main{
+    letter-spacing: 5px;
+    color: brown;
+}
+
+h3{
+    font-weight:lighter;
+    color: brown;
+}
+
+.NO1{
+    font-size: xx-small;
+    color: brown;
+}
+
+.NO2{
+     font-style: italic;
+     color: brown;
+}
+
+a{
+    color: brown;
+    background-color: yellow;
+    
+}
